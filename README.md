@@ -56,9 +56,7 @@
 ---
 
 ## ⚙️ DEVELOPMENT WORKFLOW
-- AI-assisted engineering using **Claude Code** (rapid prototyping + iteration)  
-- Backend + data systems using **Supabase & APIs**  
-- Cloud experimentation and deployment via **Google Cloud Console**  
+- AI-assisted engineering using **Claude Code** (rapid prototyping + iteration)     
 - Containerized environments with **Docker**  
 - Structured version control and system evolution using **Git/GitHub**  
 
