@@ -15,44 +15,62 @@
 
 ---
 
-## 🧠 AI & Development
-- **Systems Programming:** C (low-level), Python (orchestration), JavaScript (async interfaces)  
-- **AI Architecture:** Local LLM stacks, agent frameworks, tool execution layers, context/state handling  
-- **Inference Engineering:** Quantization (GGUF), memory mapping, VRAM optimization, CPU↔GPU scheduling  
-- **Agent Systems:** Multi-step reasoning, tool chaining, autonomous workflows, feedback loops  
-- **Automation:** Event-driven pipelines, schedulers, OS-level triggers  
-- **Computer Vision:** Real-time pipelines, camera integration, detection systems  
-- **Linux Systems:** Process control, scripting, environment tuning, service orchestration  
+## 🛠 Technical Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,nodejs,mongodb,linux,ubuntu,arch,redhat,docker,git,github,arduino&perline=8" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Kali_Linux-black?style=for-the-badge&logo=kalilinux&logoColor=blue"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-black?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Wireshark-black?style=for-the-badge&logo=wireshark&logoColor=blue"/>
+  <img src="https://img.shields.io/badge/Postman-black?style=for-the-badge&logo=postman"/>
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-black?style=for-the-badge&logo=cisco"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ESP32-black?style=for-the-badge&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ESP8266-black?style=for-the-badge&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Raspberry_Pi_Pico-black?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/STM32-black?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jetson_Nano-black?style=for-the-badge&logo=nvidia&logoColor=green"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MATLAB-black?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Cadence-black?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Vivado-black?style=for-the-badge"/>
+</p>
 
 ---
 
-## ⚡ Engineering & Hardware
-- **Embedded Platforms:** ESP32, ESP8266, Raspberry Pi Pico, STM32, Jetson Nano  
-- **MATLAB:** Signal processing, algorithm prototyping  
-- **Cadence:** VLSI design (schematic → layout → simulation)  
-- **Vivado:** FPGA design, RTL synthesis, implementation  
-- **System Design:** Hardware + AI + software integration  
+## 🧠 AI & Systems
+- Local LLM deployment, agent frameworks, tool chaining  
+- Inference optimization (quantization, VRAM-aware execution)  
+- Event-driven automation pipelines and system triggers  
+- Real-time computer vision pipelines  
+- End-to-end system integration (AI + hardware + software)  
 
 ---
 
 ## 🔐 Cybersecurity
-- **Platforms:** Kali Linux, NetHunter  
-- **Tools:** Burp Suite, Wireshark, Social Engineering Toolkit  
-- **Areas:** Network analysis, vulnerability testing, reverse engineering basics  
+- Kali Linux, NetHunter  
+- Burp Suite, Wireshark, Cisco Packet Tracer  
+- Network analysis, vulnerability testing, reverse engineering basics  
 
 ---
 
 ## 🚀 Selected Systems
 - **KRAVEN** → Local AI system (vision + voice + automation)  
-- **Edge Vision Node** → ESP32 camera-based real-time detection system  
-- **Autonomous AI Agent** → Task planning + execution with tool chaining  
-- **Smart Surveillance Pipeline** → AI-based anomaly detection + alerting  
+- **Autonomous Agent System** → Multi-step task execution with tool chaining  
+- **Edge Vision Node** → ESP32-based real-time detection system  
+- **Smart Surveillance Pipeline** → AI anomaly detection + alerting  
 - **Network Traffic Analyzer** → Packet inspection + anomaly detection  
-- **IoT Automation Hub** → Embedded control system with sensors + triggers  
-- **FPGA Digital System** → Logic design implemented on FPGA (Vivado)  
-- **VLSI Design Flow** → Circuit design and simulation using Cadence  
+- **IoT Automation Hub** → Embedded control system with sensors  
+- **FPGA Digital Design** → Implemented using Vivado  
+- **VLSI Design Flow** → Cadence schematic → layout → simulation  
 - **Signal Processing Toolkit** → MATLAB-based radar/signal analysis  
-- **Reverse Engineering Lab** → Binary analysis + behavior tracing  
 
 ---
 
