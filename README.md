@@ -1,4 +1,4 @@
-<h1 align="center">  Satya Kishore</h1>
+<h1 align="center">⚡ Satya Kishore</h1>
 <h3 align="center">AI Systems • Embedded Intelligence • Cybersecurity</h3>
 
 <p align="center">
@@ -7,7 +7,7 @@
 
 ---
 
-##  SYSTEM PROFILE
+## 🧠 SYSTEM PROFILE
 - Architecting **end-to-end intelligent systems** (AI + Embedded + Software)  
 - Building **KRAVEN** → a local-first autonomous AI system (vision + voice + execution)  
 - Focus: **offline AI, autonomous agents, real-time systems, edge intelligence**  
@@ -45,7 +45,7 @@
 
 ---
 
-##  AI SYSTEMS ENGINEERING
+## 🧠 AI SYSTEMS ENGINEERING
 - Local LLM stacks, agent orchestration, tool execution layers  
 - Inference optimization → quantization, memory mapping, VRAM-aware execution  
 - Autonomous agents → planning, reasoning, feedback loops  
@@ -57,13 +57,14 @@
 
 ## ⚙️ DEVELOPMENT WORKFLOW
 - AI-assisted engineering using **Claude Code** (rapid prototyping + iteration)  
-- Backend + data systems using   
+- Backend + data systems using **Supabase & APIs**  
+- Cloud experimentation and deployment via **Google Cloud Console**  
 - Containerized environments with **Docker**  
 - Structured version control and system evolution using **Git/GitHub**  
 
 ---
 
-##  CYBERSECURITY
+## 🔐 CYBERSECURITY
 - Kali Linux, NetHunter environments  
 - Burp Suite, Wireshark, Cisco Packet Tracer  
 - Network traffic analysis + vulnerability testing  
