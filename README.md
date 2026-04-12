@@ -1,4 +1,4 @@
-<h1 align="center">⚡ Satya Kishore</h1>
+<h1 align="center"> Satya Kishore</h1>
 <h3 align="center">AI Systems • Embedded Intelligence • Cybersecurity</h3>
 
 <p align="center">
