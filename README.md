@@ -2,111 +2,88 @@
 <h3 align="center">VLSI Design • FPGA Development • Embedded Systems</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=00F7FF&center=true&vCenter=true&width=800&lines=Digital+Design+%7C+RTL+Development;FPGA+Prototyping+%7C+Embedded+Systems;Cadence+%7C+Vivado+%7C+MATLAB;Building+the+Next+Generation+of+Hardware" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=00F7FF&center=true&vCenter=true&width=700&lines=Digital+Design+and+VLSI;FPGA+Development;Embedded+Systems+Engineering;Hardware+and+System+Design" />
 </p>
 
 ---
 
-## 🧠 About Me
+## About
 
-- Electronics and Communication Engineering student focused on **VLSI Design, FPGA Development, and Embedded Systems**
-- Interested in **ASIC Design, Verification, Physical Design, and Digital System Architecture**
-- Experience with **Cadence, Vivado, MATLAB, Linux, and Microcontroller Platforms**
-- Passionate about transforming ideas into efficient hardware implementations
+Electronics and Communication Engineering student with interests in VLSI Design, FPGA Development, Digital Systems, and Embedded Engineering.
+
+Experienced with digital circuit design, hardware implementation, simulation workflows, and embedded platforms. Passionate about developing reliable and efficient hardware systems through practical engineering and continuous project development.
 
 ---
 
-## 🛠 Technical Stack
+## Technical Skills
+
+### Languages
+- C
+- C++
+- Python
+- Verilog
+
+### VLSI & FPGA
+- RTL Design
+- Digital Logic Design
+- Finite State Machines (FSM)
+- FPGA Design
+- Hardware Verification Fundamentals
+- ASIC Design Flow Fundamentals
+
+### Tools
+- Cadence Virtuoso
+- Xilinx Vivado
+- MATLAB
+- Git
+- GitHub
+- Linux
+
+### Embedded Platforms
+- ESP32
+- ESP8266
+- Raspberry Pi Pico
+- STM32
+- Jetson Nano
+- Arduino
+
+---
+
+## Technologies
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,arduino&perline=7" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Verilog-000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SystemVerilog-000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Vivado-000?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Cadence-000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Vivado-000?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/MATLAB-000?style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ESP32-000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/ESP8266-000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Raspberry_Pi_Pico-000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/STM32-000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Jetson_Nano-000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Verilog-000?style=for-the-badge"/>
 </p>
 
 ---
 
-## ⚡ Core Areas
-
-### Digital Design
-- Combinational Logic Design
-- Sequential Circuit Design
-- Finite State Machines (FSM)
-- RTL Design
-- FPGA Prototyping
-
-### VLSI Design
-- ASIC Design Flow
-- Logic Synthesis
-- Physical Design Fundamentals
-- Timing Analysis
-- Verification Fundamentals
-
-### Embedded Systems
-- ESP32 / ESP8266
-- Raspberry Pi Pico
-- STM32
-- Hardware-Software Co-Design
-- Sensor Integration
-
-### Engineering Tools
-- Cadence Virtuoso
-- Xilinx Vivado
-- MATLAB
-- Linux Environment
-- Git & GitHub
-
----
-
-## 🚀 Featured Projects
+## Projects
 
 ### FPGA Digital Design
-Implementation of digital circuits and logic systems using FPGA workflows and Vivado.
+Implementation of digital systems and logic circuits using FPGA design methodologies and Vivado.
 
 ### VLSI Design Flow
-Circuit design, schematic capture, simulation, and layout implementation using Cadence.
+Circuit design, simulation, and layout implementation using Cadence tools.
 
-### Signal Processing Toolkit
-MATLAB-based signal analysis and processing implementations.
-
-### Embedded Automation Platform
-Microcontroller-based automation systems using ESP32 and STM32 platforms.
+### Embedded Automation System
+Development of embedded control and monitoring systems using microcontroller platforms.
 
 ### Radar Signal Classification
-Signal analysis and classification methodologies for radar applications.
+Signal processing and classification methodologies for radar-based applications.
 
-### KRAVEN Hardware Integration
-Exploration of AI-assisted embedded and edge computing workflows.
-
----
-
-## 📈 Current Learning Path
-
-- RTL Design using Verilog/SystemVerilog
-- Advanced FPGA Development
-- ASIC Design Flow
-- Static Timing Analysis (STA)
-- Digital Verification Methodologies
-- Physical Design Concepts
-- Semiconductor Industry Workflows
+### Hardware-AI Integration
+Integration of embedded hardware platforms with intelligent software systems.
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Kishore-3021&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
@@ -115,7 +92,7 @@ Exploration of AI-assisted embedded and edge computing workflows.
 
 ---
 
-## 🔥 Contribution Activity
+## Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kishore-3021&theme=tokyo-night&hide_border=true"/>
@@ -123,6 +100,7 @@ Exploration of AI-assisted embedded and edge computing workflows.
 
 ---
 
-## 🎯 Career Objective
+## Contact
 
-Aspiring VLSI Engineer focused on digital design, FPGA implementation, ASIC development, and semiconductor technologies. Continuously building practical projects while strengthening foundations in modern chip design workflows.
+- GitHub: https://github.com/Kishore-3021
+- LinkedIn: Add your LinkedIn profile here
