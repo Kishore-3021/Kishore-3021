@@ -20,52 +20,52 @@ Focused on **local-first AI, agentic systems, LLM applications, and production-r
 
 ---
 
-## 💫 About Me
+## About Me
 
 I'm an **AI Engineer focused on building intelligent software systems** rather than simply integrating AI APIs.
 
 My interests are centered around:
 
-- 🤖 Generative AI & Large Language Models
-- 🧠 AI Agents & Agentic Architectures
-- 🔎 Retrieval-Augmented Generation
-- 🗃️ AI Memory & Context Management
-- 🛠️ Tool Calling & Function Calling
-- 💻 Local & Private AI Systems
-- ⚙️ AI Automation
-- 🚀 Production-ready AI Applications
+- Generative AI & Large Language Models
+- AI Agents & Agentic Architectures
+- Retrieval-Augmented Generation
+- AI Memory & Context Management
+- Tool Calling & Function Calling
+- Local & Private AI Systems
+- AI Automation
+- Production-ready AI Applications
 
 I enjoy exploring how AI systems can move beyond simple question-answering and become systems capable of **reasoning, planning, remembering, interacting with tools, and completing real-world tasks.**
 
 ---
 
-## 🔭 Currently Working On
+## Currently Working On
 
-- 🤖 AI agents with tool execution and autonomous workflows
-- 🧠 Local-first AI systems using locally hosted LLMs
-- 🔎 RAG pipelines and knowledge retrieval systems
-- 🗃️ AI memory architectures for persistent context
-- ⚙️ AI automation and intelligent task execution
-- 🧩 Reliable architectures for production AI agents
-
----
-
-## 🌱 Currently Learning
-
-- 🧠 Deep Learning
-- 🤖 Generative AI
-- 🔤 Large Language Models
-- 🔎 Retrieval-Augmented Generation
-- 🧩 Agentic AI Architecture
-- 🛠️ Tool Calling & Function Calling
-- 🗃️ Vector Databases
-- 🧠 AI Memory Systems
-- 🚀 LLM Deployment & Optimization
-- 📊 MLOps
+- AI agents with tool execution and autonomous workflows
+- Local-first AI systems using locally hosted LLMs
+- RAG pipelines and knowledge retrieval systems
+- AI memory architectures for persistent context
+- AI automation and intelligent task execution
+- Reliable architectures for production AI agents
 
 ---
 
-## 👯 Looking to Collaborate On
+##  Currently Learning
+
+- Deep Learning
+- Generative AI
+- Large Language Models
+- Retrieval-Augmented Generation
+- Agentic AI Architecture
+- Tool Calling & Function Calling
+- Vector Databases
+- AI Memory Systems
+- LLM Deployment & Optimization
+- MLOps
+
+---
+
+## Looking to Collaborate On
 
 - Generative AI projects
 - AI Agent frameworks
@@ -78,7 +78,7 @@ I enjoy exploring how AI systems can move beyond simple question-answering and b
 
 ---
 
-## 🤝 Looking for Help With
+##Looking for Help With
 
 - Scalable AI agent architectures
 - Production-grade LLM systems
@@ -89,9 +89,9 @@ I enjoy exploring how AI systems can move beyond simple question-answering and b
 
 ---
 
-# 💻 Tech Stack
+# Tech Stack
 
-### 🧠 AI / Machine Learning
+### AI / Machine Learning
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -101,14 +101,14 @@ I enjoy exploring how AI systems can move beyond simple question-answering and b
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-### 🤖 Generative AI
+### Generative AI
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
-### 🧩 AI Engineering
+### AI Engineering
 
 ![LLM](https://img.shields.io/badge/LLM-2563EB?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
@@ -116,14 +116,14 @@ I enjoy exploring how AI systems can move beyond simple question-answering and b
 ![Vector Databases](https://img.shields.io/badge/Vector%20Databases-7C3AED?style=for-the-badge)
 ![MLOps](https://img.shields.io/badge/MLOps-FF6F00?style=for-the-badge)
 
-### ⚙️ Backend & APIs
+### Backend & APIs
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge)
 
-### 🗄️ Databases
+###  Databases
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -131,7 +131,7 @@ I enjoy exploring how AI systems can move beyond simple question-answering and b
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### ☁️ Cloud & Deployment
+###  Cloud & Deployment
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -139,7 +139,7 @@ I enjoy exploring how AI systems can move beyond simple question-answering and b
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-### 🛠️ Development Tools
+###  Development Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -150,25 +150,25 @@ I enjoy exploring how AI systems can move beyond simple question-answering and b
 
 ---
 
-# 🚀 What I Build
+#  What I Build
 
 <div align="center">
 
 | Area | Focus |
 |------|-------|
-| 🤖 AI Agents | Tool use, planning, execution & autonomy |
-| 🧠 LLM Systems | Local & API-based language models |
-| 🔎 RAG | Retrieval, embeddings & knowledge systems |
-| 🗃️ AI Memory | Persistent context & memory architectures |
-| ⚙️ Automation | AI-powered workflows & task execution |
-| 💻 Local AI | Private, offline-capable intelligent systems |
-| 🚀 AI Applications | Production-oriented LLM products |
+|  AI Agents | Tool use, planning, execution & autonomy |
+|  LLM Systems | Local & API-based language models |
+|  RAG | Retrieval, embeddings & knowledge systems |
+|  AI Memory | Persistent context & memory architectures |
+|  Automation | AI-powered workflows & task execution |
+|  Local AI | Private, offline-capable intelligent systems |
+|  AI Applications | Production-oriented LLM products |
 
 </div>
 
 ---
 
-# 📊 GitHub Stats
+#  GitHub Stats
 
 <div align="center">
 
@@ -180,13 +180,13 @@ I enjoy exploring how AI systems can move beyond simple question-answering and b
 
 ---
 
-# 🧠 AI Philosophy
+#  AI Philosophy
 
 > **AI should not only answer. It should understand the task, reason about it, use the right tools, remember what matters, and execute.**
 
 ---
 
-# 📫 Let's Connect
+#  Let's Connect
 
 <div align="center">
 
