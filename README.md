@@ -168,18 +168,6 @@ I enjoy exploring how AI systems can move beyond simple question-answering and b
 
 ---
 
-#  GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Kishore-3021&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kishore-3021&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" height="180"/>
-
-</div>
-
----
-
 #  AI Philosophy
 
 > **AI should not only answer. It should understand the task, reason about it, use the right tools, remember what matters, and execute.**
