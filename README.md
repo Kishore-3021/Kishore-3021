@@ -1,203 +1,104 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19&height=220&section=header&text=Kishore&fontSize=55&fontColor=fff&animation=fadeIn&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Intelligent%20Systems&descAlignY=68&descSize=18)
+
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19&height=220&section=header&text=Kishore&fontSize=55&fontColor=fff&animation=fadeIn&desc=AI%20Engineer%20%7C%20LLMs%20%7C%20AI%20Agents%20%7C%20Local%20AI&descAlignY=68&descSize=18)
 
 <div align="center">
 
 # AI Engineer
 
-### Generative AI • LLMs • AI Agents • RAG • Automation
+**LLMs · RAG · AI Agents · Local AI · Python**
 
-Building intelligent systems that can **reason, use tools, remember context, and execute tasks.**
+Building intelligent systems that understand context, retrieve information, use tools, and execute real tasks.
 
-Focused on **local-first AI, agentic systems, LLM applications, and production-ready AI engineering.**
-
-<br>
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-satyakishore.me-8B5CF6?style=for-the-badge&logo=firefox&logoColor=white)](https://satyakishore.me)
 [![GitHub](https://img.shields.io/badge/GitHub-Kishore--3021-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kishore-3021)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kishore-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kishore1727)
-[![Instagram](https://img.shields.io/badge/Instagram-_.Kishore1727._-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_.Kishore1727._)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kishore1727-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kishore1727)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-I'm an **AI Engineer focused on building intelligent software systems** rather than simply integrating AI APIs.
+I'm an engineering student working toward a career in AI engineering. My focus is on intelligent software systems — specifically the kind that go beyond question-answering to understand context, retrieve information, call tools, and complete real tasks.
 
-My interests are centered around:
-
-- Generative AI & Large Language Models
-- AI Agents & Agentic Architectures
-- Retrieval-Augmented Generation
-- AI Memory & Context Management
-- Tool Calling & Function Calling
-- Local & Private AI Systems
-- AI Automation
-- Production-ready AI Applications
-
-I enjoy exploring how AI systems can move beyond simple question-answering and become systems capable of **reasoning, planning, remembering, interacting with tools, and completing real-world tasks.**
+I work with local LLMs, agentic architectures, RAG pipelines, and AI automation. Most of what I build is oriented around practical systems that actually run, interact with the real world, and do something measurable.
 
 ---
 
-## Currently Working On
+## Engineering Focus
 
-- AI agents with tool execution and autonomous workflows
-- Local-first AI systems using locally hosted LLMs
-- RAG pipelines and knowledge retrieval systems
-- AI memory architectures for persistent context
-- AI automation and intelligent task execution
-- Reliable architectures for production AI agents
-
----
-
-##  Currently Learning
-
-- Deep Learning
-- Generative AI
-- Large Language Models
-- Retrieval-Augmented Generation
-- Agentic AI Architecture
-- Tool Calling & Function Calling
-- Vector Databases
-- AI Memory Systems
-- LLM Deployment & Optimization
-- MLOps
+| Area | What I'm building and studying |
+|------|-------------------------------|
+| Local AI | Fully local LLM deployments on-device using Ollama |
+| AI Agents | Multi-step agents with tool dispatch, validation, and verified execution |
+| RAG | Hybrid retrieval (vector + keyword), grounded generation, knowledge systems |
+| AI Memory | Persistent context, session state, knowledge bases |
+| Tool Calling | Structured capability registries, parameter validation, real action execution |
+| LLM Integration | Local and API-based models — Qwen, Gemini, Groq, Llama |
+| Automation | AI-driven workflows that interact with real system state |
 
 ---
 
-## Looking to Collaborate On
+## Projects
 
-- Generative AI projects
-- AI Agent frameworks
-- LLM applications
-- RAG systems
-- Open-source AI tools
-- AI automation platforms
-- Local-first AI projects
-- Intelligent developer tools
+### AI Systems
 
----
+- **[Meera](https://github.com/Kishore-3021/Meera)** — Local AI orchestration layer built on Ollama + Qwen 2.5. Routes intent across 64 registered tool capabilities, executes real actions on Windows, verifies outcomes via a strict plan → validate → execute → verify pipeline, and grounds web answers through SearXNG. Actively developed.
 
-##Looking for Help With
+- **[Enterprise Customer Support Assistant](https://github.com/Kishore-3021/Enterprise-Customer-Support-Assistant)** — RAG system with hybrid search (FAISS vector + BM25 keyword) and reciprocal rank fusion across multiple knowledge sources. Runs on a local Ollama LLM with a Streamlit chat interface and source citations.
 
-- Scalable AI agent architectures
-- Production-grade LLM systems
-- Advanced agent memory
-- Multi-agent architectures
-- LLM evaluation & reliability
-- AI system optimization
+- **[KrishAI / KRAVEN](https://github.com/Kishore-3021/KrishAI)** — AI-assisted developer security tool. Scans a project's dependencies via OSV, synthesizes findings into an actionable brief using Gemini 2.5 Flash, and gates remediation behind explicit approval. Built with LangGraph and a Rich terminal interface.
+
+- **[CelestialBeing](https://github.com/Kishore-3021/CelestialBeing)** — Serverless Discord AI assistant deployed on Vercel, powered by Groq LPU + Llama 3. Responds to slash commands with no persistent server and automatic model fallback on rate limits.
+
+- **[openhuman](https://github.com/Kishore-3021/openhuman)** *(fork of tinyhumansai/openhuman)* — Studying a Rust-based local-first AI memory, orchestration, and agent-fleet architecture.
+
+**→ [View all repositories](https://github.com/Kishore-3021?tab=repositories)**
 
 ---
 
-# Tech Stack
+## Tech Stack
 
-### AI / Machine Learning
+**Languages**
+Python · JavaScript / Node.js
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+**AI / LLM**
+Ollama · Qwen 2.5 · Gemini API · Groq · Llama 3 · LangChain · LangGraph
 
-### Generative AI
+**AI Engineering**
+RAG · FAISS · BM25 · Hybrid Search · AI Agents · Tool Calling · Local LLMs · SearXNG
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-
-### AI Engineering
-
-![LLM](https://img.shields.io/badge/LLM-2563EB?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-111827?style=for-the-badge)
-![Vector Databases](https://img.shields.io/badge/Vector%20Databases-7C3AED?style=for-the-badge)
-![MLOps](https://img.shields.io/badge/MLOps-FF6F00?style=for-the-badge)
-
-### Backend & APIs
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge)
-
-###  Databases
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-###  Cloud & Deployment
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-###  Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+**Development**
+Git · SQLite · Streamlit · Flask · Playwright · Docker · Vercel · Windows / PowerShell
 
 ---
 
-#  What I Build
+## Current Direction
+
+- Building Meera's persistent agent layer: continuous environment awareness, resumable task state, and reliability-aware tool selection
+- Deepening understanding of RAG architectures, vector retrieval, and reranking strategies
+- Studying multi-step agentic patterns that remain reliable on small local models
+- Exploring AI memory systems for persistent context across sessions
+
+---
+
+## Engineering Perspective
+
+Generating a response is the easy part. The harder problem is building a system that understands what's actually being asked, finds the right information, uses the right tools, verifies what happened, and knows when the task is genuinely complete.
+
+---
+
+## Connect
 
 <div align="center">
 
-| Area | Focus |
-|------|-------|
-|  AI Agents | Tool use, planning, execution & autonomy |
-|  LLM Systems | Local & API-based language models |
-|  RAG | Retrieval, embeddings & knowledge systems |
-|  AI Memory | Persistent context & memory architectures |
-|  Automation | AI-powered workflows & task execution |
-|  Local AI | Private, offline-capable intelligent systems |
-|  AI Applications | Production-oriented LLM products |
-
-</div>
-
----
-
-#  AI Philosophy
-
-> **AI should not only answer. It should understand the task, reason about it, use the right tools, remember what matters, and execute.**
-
----
-
-#  Let's Connect
-
-<div align="center">
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-satyakishore.me-8B5CF6?style=for-the-badge&logo=firefox&logoColor=white)](https://satyakishore.me)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kishore-3021)
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kishore1727)
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_.Kishore1727._)
-
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjvaskishore0930@gmail.com)
 
-<br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Kishore-3021&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS)
-
 </div>
 
 ---
-
-<div align="center">
-
-### Build. Reason. Automate. Evolve.
-
-</div>
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19&height=120&section=footer)
