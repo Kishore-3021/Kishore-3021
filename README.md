@@ -101,4 +101,10 @@ Generating a response is the easy part. The harder problem is building a system 
 
 ---
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Kishore-3021&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
+
+---
+
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19&height=120&section=footer)
