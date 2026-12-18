@@ -102,20 +102,7 @@ My work centers on **local-first LLMs**, **multi-step agentic architectures**, *
 
 ---
 
-## GitHub Activity
 
-<div align="center">
-
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=Kishore-3021&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="Kishore-3021 GitHub Stats" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kishore-3021&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0" alt="Kishore-3021 Top Languages" />
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=Kishore-3021&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=38BDF8&currStreakLabel=A78BFA&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="Kishore-3021 GitHub Streak" />
-
-</div>
-
----
 
 <div align="center">
 
